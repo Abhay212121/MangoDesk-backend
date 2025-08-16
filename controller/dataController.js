@@ -4,7 +4,7 @@ const db = require('../db/queries');
 const sendEmail = require("../utils/emailTransporter");
 dotenv.config();
 
-const groq = new Groq({ apiKey: process.env.apiKey });
+const groq = new Groq({ apiKey: process.env.API_KEY });
 
 const summarizeDataController = async (req, res) => {
     try {
